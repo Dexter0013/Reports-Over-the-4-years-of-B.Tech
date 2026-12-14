@@ -28,4 +28,4 @@ The testbed runs in an isolated Ubuntu Linux environment inside Oracle VM Virtua
 * **Operator Interface & Logs:** Control & Operator GUI (`:5000`), `dataflow.json`
 
 ## Project Structure
-Find out more about the project in this Github repo: 
+Find out more about the project in this Github repo: https://github.com/Dexter0013/Tiny-ML-Case-Study
