@@ -1,3 +1,1 @@
-# Blazing-Sun
-My first GitHub Repo
-<br> Author-Dex
+# Reports Over the 4 Years of B.Tech
