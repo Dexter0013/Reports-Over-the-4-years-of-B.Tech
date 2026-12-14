@@ -19,4 +19,4 @@ Given **8-frame window embeddings** extracted from a frozen **DINOv2-Small** bac
 * **Foundational R&D Modules:** Supported by earlier internship investigations into **multi-camera stereo calibration** and **comparative case studies on lightweight Vision Transformers (ViTs)** to map geometric and real-time latency constraints.
 
 ## Project Structure
-Find out more about this project in this GitHub repo: 
+Find out more about this project in this GitHub repo: https://github.com/Dexter0013/Direct-Preference-Optimization-Case-Studies
