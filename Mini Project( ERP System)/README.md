@@ -27,4 +27,4 @@ Smart-Class-Tracker unifies institutional management, academic tracking, and pre
 * **AI Platform:** Groq AI (including Mixtral-8x7b)
 
 ## Project Structure
-Find out about the project in this GitHub repo: 
+Find out about the project in this GitHub repo: https://github.com/Dexter0013/Smart-Class-Tracker/tree/main/erpsys-nextjs
