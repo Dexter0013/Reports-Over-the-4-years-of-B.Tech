@@ -18,7 +18,7 @@ Growing volumes of electronic waste pose environmental, health, and economic cha
 
 * **Dataset Size:** 2,400+ annotated images (with data augmentation applied to improve robustness)
 * **Classes (8):** Batteries, Cables, Keyboards, Laptops, Monitors, Mice, Printed Circuit Boards (PCBs), Phones
-* **Benchmark Metric:** ~66.9% mAP@0.5 (fine-tuned YOLOv8n)
+* **Benchmark Metric:** ~80% mAP@0.5 (fine-tuned YOLOv8n)
 * **Evaluation Artifacts:** Confusion matrices and precision-recall curves.
 
 ## System Architecture
