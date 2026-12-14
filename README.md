@@ -50,5 +50,4 @@ A compiled archive of academic project reports, internship documentation, and en
 ```
 
 ## License
-
-Add your repository license details here (for example, MIT, Apache-2.0, or academic/educational use).
+MIT Licence
