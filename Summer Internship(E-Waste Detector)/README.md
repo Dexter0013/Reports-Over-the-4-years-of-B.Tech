@@ -8,7 +8,7 @@ Growing volumes of electronic waste pose environmental, health, and economic cha
 
 ## Key Features
 
-* **YOLOv8n Object Detection:** Uses the lightweight YOLOv8n architecture fine-tuned for e-waste recognition, achieving approximately **66.9% mAP@0.5** on the custom dataset.
+* **YOLOv8n Object Detection:** Uses the lightweight YOLOv8n architecture fine-tuned for e-waste recognition, achieving approximately **80% mAP@0.5** on the custom dataset.
 * **Custom E-Waste Dataset:** Built on a curated and augmented dataset of **2,400+ annotated images** covering diverse real-world placements, scales, and cluttered backgrounds.
 * **8 Target Categories:** Detects batteries, cables, keyboards, laptops, monitors, mice, printed circuit boards (PCBs), and phones.
 * **Real-Time Inference & Dashboard:** Combines a FastAPI backend for image inference with an interactive frontend dashboard to inspect detected objects and confidence metrics.
@@ -28,4 +28,4 @@ Growing volumes of electronic waste pose environmental, health, and economic cha
 * **Frontend Dashboard:** Interactive UI for uploading/viewing images, inspecting bounding boxes/labels, and reviewing confidence metrics[cite: 1].
 
 ## Project Structure
-To find out about the project, check out this GitHub repo:
+To find out about the project, check out this GitHub repo: https://github.com/Dexter0013/ewaste-fastapi
